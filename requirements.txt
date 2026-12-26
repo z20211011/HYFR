@@ -1,0 +1,16 @@
+# core
+torch>=2.0
+torchvision
+numpy
+scipy
+scikit-image
+pillow
+tqdm
+
+# projection operators and flow prior
+torch-radon>=3.0
+# torchcfm (U-Net of the CFM prior):
+#   pip install git+https://github.com/atong01/conditional-flow-matching.git
+
+# clinical DICOM loading
+pydicom
